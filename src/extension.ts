@@ -53,8 +53,7 @@ export function activate(context: vscode.ExtensionContext): void {
     try {
       const data = JSON.parse(trimmed);
       jsonTreeProvider.setData(data);
-      // 自动显示 JSON Viewer 面板
-      vscode.commands.executeCommand("devtoolsJsonViewer.focus");
+      // 自动检测时只更新数据，不抢焦点
     } catch {
       // Not valid JSON, ignore silently
     }
