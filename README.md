@@ -1,4 +1,4 @@
-# DevTools - Developer Toolkit for VS Code
+# DevKit - Developer Toolkit for VS Code
 
 [![Version](https://vsmarketplacebadges.dev/version-short/vs-dev-tools.devtools-vscode-extension.svg)](https://marketplace.visualstudio.com/items?itemName=vs-dev-tools.devtools-vscode-extension)
 [![Installs](https://vsmarketplacebadges.dev/installs-short/vs-dev-tools.devtools-vscode-extension.svg)](https://marketplace.visualstudio.com/items?itemName=vs-dev-tools.devtools-vscode-extension)
@@ -20,6 +20,7 @@ A lightweight VS Code extension that provides everyday text processing tools for
 | JSON Minify            | Compress formatted JSON into a single line                                     |
 | JSON Escape            | Escape special characters (`"`, `\`, `\n`, `\r`, `\t`)                         |
 | JSON Unescape          | Unescape sequences back to original characters, auto-strips surrounding quotes |
+| JSON Viewer            | Interactive tree view for browsing JSON — shows Array[n] and Object{n} counts  |
 | Timestamp → Date       | Convert Unix timestamp to `YYYY-MM-DD HH:mm:ss` (UTC+8)                        |
 | Date → Timestamp       | Convert date string to seconds-level Unix timestamp (UTC+8)                    |
 | Run Curl               | Auto-detect curl commands in any file and run them via CodeLens                |
@@ -30,20 +31,20 @@ A lightweight VS Code extension that provides everyday text processing tools for
 
 1. Select text in the editor
 2. Right-click to open the context menu
-3. Find the **DevTools** submenu
+3. Find the **DevKit** submenu
 4. Pick the tool you need
 
-> The DevTools submenu only appears when text is selected.
+> The DevKit submenu only appears when text is selected.
 
 ### Command Palette
 
 1. Press `Cmd+Shift+P` (Mac) or `Ctrl+Shift+P` (Windows/Linux)
-2. Type `DevTools` to filter commands
+2. Type `DevKit` to filter commands
 3. Select the desired command
 
 ### Keyboard Shortcuts
 
-All shortcuts require a text selection. Forward operations use 3 keys; reverse operations add one more modifier.
+All shortcuts require a text selection (except JSON Viewer). Forward operations use 3 keys; reverse operations add one more modifier.
 
 **Mac:**
 
@@ -54,6 +55,7 @@ All shortcuts require a text selection. Forward operations use 3 keys; reverse o
 | MD5 Hash               | `⌥⌘M`              | —                   |
 | JSON Format / Minify   | `⌥⌘J`              | `⌃⌥⌘J`              |
 | JSON Escape / Unescape | `⌥⌘E`              | `⌃⌥⌘E`              |
+| JSON Viewer            | `⌥⌘V`              | —                   |
 | Timestamp ↔ Date       | `⌥⌘T`              | `⌃⌥⌘T`              |
 
 **Windows / Linux:**
@@ -65,9 +67,21 @@ All shortcuts require a text selection. Forward operations use 3 keys; reverse o
 | MD5 Hash               | `Ctrl+Alt+M`             | —                              |
 | JSON Format / Minify   | `Ctrl+Alt+J`             | `Ctrl+Alt+Shift+J`             |
 | JSON Escape / Unescape | `Ctrl+Alt+E`             | `Ctrl+Alt+Shift+E`             |
+| JSON Viewer            | `Ctrl+Alt+V`             | —                              |
 | Timestamp ↔ Date       | `Ctrl+Alt+T`             | `Ctrl+Alt+Shift+T`             |
 
-> Mnemonic: each letter matches the feature — **U**rl, **B**ase64, **M**d5, **J**son, **E**scape, **T**imestamp.
+> Mnemonic: each letter matches the feature — **U**rl, **B**ase64, **M**d5, **J**son, **E**scape, **V**iewer, **T**imestamp.
+
+### JSON Viewer (Tree View)
+
+The JSON Viewer displays JSON data as an interactive tree in the Explorer sidebar:
+
+- **Auto-detect**: Select JSON text or open a `.json` file, and the tree updates automatically
+- **Manual trigger**: Use `⌥⌘V` (Mac) or `Ctrl+Alt+V` to open the viewer
+- **Array nodes** show element count: `Array[4]`
+- **Object nodes** show property count: `Object{6}`
+- **Click** a primitive value to copy it to clipboard
+- **Collapse All** button to fold the entire tree
 
 ### Curl Runner (CodeLens)
 
@@ -104,7 +118,7 @@ curl -X POST https://api.example.com/chat \
 
 Click **▶ Run Curl** and the full command is merged into a single line and sent to the terminal.
 
-You can also select curl command text and run `DevTools: Run Curl` from the command palette.
+You can also select curl command text and run `DevKit: Run Curl` from the command palette.
 
 ## Detailed Reference
 
@@ -189,6 +203,10 @@ Date:         2024-01-01 08:00:00
 
 ## Installation
 
+### From Marketplace
+
+Search for **Dev Kit** in the Extensions view, or install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=vs-dev-tools.devtools-vscode-extension).
+
 ### From VSIX
 
 1. Download the `.vsix` file
@@ -197,18 +215,13 @@ Date:         2024-01-01 08:00:00
 4. Select the `.vsix` file
 5. Reload the window (`Cmd+Shift+P` → `Developer: Reload Window`)
 
-### From Marketplace
-
-Search for **DevTools** in the Extensions view, or install from the [VS Code Marketplace](https://marketplace.visualstudio.com/).
-
 ### Build from Source
 
 ```bash
-git clone <repo-url>
-cd devtools-vscode-extension
+git clone https://github.com/xuxiao415/vs-dev-tools.git
+cd vs-dev-tools
 npm install
-npm run compile
-npx @vscode/vsce package --allow-missing-repository --allow-star-activation
+npm run package
 ```
 
 ## Tech Stack
