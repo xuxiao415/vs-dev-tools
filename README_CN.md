@@ -1,5 +1,10 @@
 # DevTools - VS Code 开发者工具集
 
+[![Version](https://img.shields.io/visual-studio-marketplace/v/vs-dev-tools.devtools-vscode-extension?label=VS%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=vs-dev-tools.devtools-vscode-extension)
+[![Installs](https://img.shields.io/visual-studio-marketplace/i/vs-dev-tools.devtools-vscode-extension)](https://marketplace.visualstudio.com/items?itemName=vs-dev-tools.devtools-vscode-extension)
+[![Rating](https://img.shields.io/visual-studio-marketplace/r/vs-dev-tools.devtools-vscode-extension)](https://marketplace.visualstudio.com/items?itemName=vs-dev-tools.devtools-vscode-extension)
+[![License](https://img.shields.io/github/license/xuxiao415/vs-dev-tools)](https://github.com/xuxiao415/vs-dev-tools/blob/main/LICENSE)
+
 一个轻量级的 VS Code 扩展，提供日常开发中常用的文本处理工具。选中文本，一键转换，结果直接替换。
 
 ## 功能一览
