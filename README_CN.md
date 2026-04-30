@@ -243,4 +243,4 @@ npm run package
 
 ## License
 
-MIT
+Apache-2.0
