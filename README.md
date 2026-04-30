@@ -1,8 +1,8 @@
 # DevTools - Developer Toolkit for VS Code
 
-[![Version](https://img.shields.io/visual-studio-marketplace/v/vs-dev-tools.devtools-vscode-extension?label=VS%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=vs-dev-tools.devtools-vscode-extension)
-[![Installs](https://img.shields.io/visual-studio-marketplace/i/vs-dev-tools.devtools-vscode-extension)](https://marketplace.visualstudio.com/items?itemName=vs-dev-tools.devtools-vscode-extension)
-[![Rating](https://img.shields.io/visual-studio-marketplace/r/vs-dev-tools.devtools-vscode-extension)](https://marketplace.visualstudio.com/items?itemName=vs-dev-tools.devtools-vscode-extension)
+[![Version](https://vsmarketplacebadges.dev/version-short/vs-dev-tools.devtools-vscode-extension.svg)](https://marketplace.visualstudio.com/items?itemName=vs-dev-tools.devtools-vscode-extension)
+[![Installs](https://vsmarketplacebadges.dev/installs-short/vs-dev-tools.devtools-vscode-extension.svg)](https://marketplace.visualstudio.com/items?itemName=vs-dev-tools.devtools-vscode-extension)
+[![Rating](https://vsmarketplacebadges.dev/rating-short/vs-dev-tools.devtools-vscode-extension.svg)](https://marketplace.visualstudio.com/items?itemName=vs-dev-tools.devtools-vscode-extension)
 [![License](https://img.shields.io/github/license/xuxiao415/vs-dev-tools)](https://github.com/xuxiao415/vs-dev-tools/blob/main/LICENSE)
 
 [中文文档](README_CN.md)
