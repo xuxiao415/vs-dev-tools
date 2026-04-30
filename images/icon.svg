@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>DevTools Logo - Dark</title>
+  <defs>
+    <linearGradient id="bg4d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#374151;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1F2937;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="24" ry="24" fill="url(#bg4d)" />
+  <path d="M26,46 L46,64 L26,82" fill="none" stroke="#34D399" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="56" y1="52" x2="100" y2="52" stroke="#34D399" stroke-width="5" stroke-linecap="round" />
+  <path d="M92,44 L100,52 L92,60" fill="none" stroke="#34D399" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="56" y1="76" x2="100" y2="76" stroke="#6EE7B7" stroke-width="5" stroke-linecap="round" />
+  <path d="M64,68 L56,76 L64,84" fill="none" stroke="#6EE7B7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

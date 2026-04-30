@@ -1,0 +1,244 @@
+{
+  "name": "devtools-vscode-extension",
+  "displayName": "Dev Kit",
+  "description": "Developer text processing toolkit: URL encode/decode, Base64, MD5 hash, JSON format/minify/escape, timestamp conversion, and curl runner",
+  "publisher": "vs-dev-tools",
+  "version": "0.0.2",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xuxiao415/vs-dev-tools.git"
+  },
+  "homepage": "https://github.com/xuxiao415/vs-dev-tools#readme",
+  "bugs": {
+    "url": "https://github.com/xuxiao415/vs-dev-tools/issues"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Formatters",
+    "Other"
+  ],
+  "keywords": [
+    "url encode",
+    "url decode",
+    "base64",
+    "md5",
+    "json format",
+    "json minify",
+    "json escape",
+    "json unescape",
+    "timestamp",
+    "curl",
+    "devtools",
+    "encode",
+    "decode",
+    "hash",
+    "开发工具",
+    "编解码",
+    "时间戳转换"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "icon": "images/icon.png",
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "devtools.urlEncode",
+        "title": "DevTools: URL Encode"
+      },
+      {
+        "command": "devtools.urlDecode",
+        "title": "DevTools: URL Decode"
+      },
+      {
+        "command": "devtools.base64Encode",
+        "title": "DevTools: Base64 Encode"
+      },
+      {
+        "command": "devtools.base64Decode",
+        "title": "DevTools: Base64 Decode"
+      },
+      {
+        "command": "devtools.md5Hash",
+        "title": "DevTools: MD5 Hash"
+      },
+      {
+        "command": "devtools.jsonFormat",
+        "title": "DevTools: JSON Format"
+      },
+      {
+        "command": "devtools.jsonMinify",
+        "title": "DevTools: JSON Minify"
+      },
+      {
+        "command": "devtools.jsonEscape",
+        "title": "DevTools: JSON Escape"
+      },
+      {
+        "command": "devtools.jsonUnescape",
+        "title": "DevTools: JSON Unescape"
+      },
+      {
+        "command": "devtools.timestampToDate",
+        "title": "DevTools: Timestamp to Date"
+      },
+      {
+        "command": "devtools.dateToTimestamp",
+        "title": "DevTools: Date to Timestamp"
+      },
+      {
+        "command": "devtools.runCurl",
+        "title": "DevTools: Run Curl"
+      }
+    ],
+    "submenus": [
+      {
+        "id": "devtools.submenu",
+        "label": "DevTools"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "submenu": "devtools.submenu",
+          "when": "editorHasSelection",
+          "group": "devtools"
+        }
+      ],
+      "devtools.submenu": [
+        {
+          "command": "devtools.urlEncode",
+          "group": "1_url"
+        },
+        {
+          "command": "devtools.urlDecode",
+          "group": "1_url"
+        },
+        {
+          "command": "devtools.base64Encode",
+          "group": "2_base64"
+        },
+        {
+          "command": "devtools.base64Decode",
+          "group": "2_base64"
+        },
+        {
+          "command": "devtools.md5Hash",
+          "group": "3_hash"
+        },
+        {
+          "command": "devtools.jsonFormat",
+          "group": "4_json"
+        },
+        {
+          "command": "devtools.jsonMinify",
+          "group": "4_json"
+        },
+        {
+          "command": "devtools.jsonEscape",
+          "group": "4_json"
+        },
+        {
+          "command": "devtools.jsonUnescape",
+          "group": "4_json"
+        },
+        {
+          "command": "devtools.timestampToDate",
+          "group": "5_timestamp"
+        },
+        {
+          "command": "devtools.dateToTimestamp",
+          "group": "5_timestamp"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "devtools.urlEncode",
+        "key": "ctrl+alt+u",
+        "mac": "alt+cmd+u",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "devtools.urlDecode",
+        "key": "ctrl+alt+shift+u",
+        "mac": "ctrl+alt+cmd+u",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "devtools.base64Encode",
+        "key": "ctrl+alt+b",
+        "mac": "alt+cmd+b",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "devtools.base64Decode",
+        "key": "ctrl+alt+shift+b",
+        "mac": "ctrl+alt+cmd+b",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "devtools.md5Hash",
+        "key": "ctrl+alt+m",
+        "mac": "alt+cmd+m",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "devtools.jsonFormat",
+        "key": "ctrl+alt+j",
+        "mac": "alt+cmd+j",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "devtools.jsonMinify",
+        "key": "ctrl+alt+shift+j",
+        "mac": "ctrl+alt+cmd+j",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "devtools.jsonEscape",
+        "key": "ctrl+alt+e",
+        "mac": "alt+cmd+e",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "devtools.jsonUnescape",
+        "key": "ctrl+alt+shift+e",
+        "mac": "ctrl+alt+cmd+e",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "devtools.timestampToDate",
+        "key": "ctrl+alt+t",
+        "mac": "alt+cmd+t",
+        "when": "editorHasSelection"
+      },
+      {
+        "command": "devtools.dateToTimestamp",
+        "key": "ctrl+alt+shift+t",
+        "mac": "ctrl+alt+cmd+t",
+        "when": "editorHasSelection"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "npm run compile && vsce package --allow-star-activation",
+    "test": "mocha"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.11",
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^25.6.0",
+    "@types/vscode": "^1.80.0",
+    "@vscode/test-electron": "^2.3.8",
+    "chai": "^4.3.10",
+    "fast-check": "^3.15.0",
+    "mocha": "^10.2.0",
+    "typescript": "^5.3.3"
+  }
+}
