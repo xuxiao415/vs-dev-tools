@@ -3,7 +3,7 @@
   "displayName": "Dev Kit",
   "description": "Developer text processing toolkit: URL encode/decode, Base64, MD5 hash, JSON format/minify/escape, timestamp conversion, and curl runner",
   "publisher": "vs-dev-tools",
-  "version": "0.0.2",
+  "version": "0.1.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/xuxiao415/vs-dev-tools.git"
@@ -47,57 +47,83 @@
     "commands": [
       {
         "command": "devtools.urlEncode",
-        "title": "DevTools: URL Encode"
+        "title": "DevKit: URL Encode"
       },
       {
         "command": "devtools.urlDecode",
-        "title": "DevTools: URL Decode"
+        "title": "DevKit: URL Decode"
       },
       {
         "command": "devtools.base64Encode",
-        "title": "DevTools: Base64 Encode"
+        "title": "DevKit: Base64 Encode"
       },
       {
         "command": "devtools.base64Decode",
-        "title": "DevTools: Base64 Decode"
+        "title": "DevKit: Base64 Decode"
       },
       {
         "command": "devtools.md5Hash",
-        "title": "DevTools: MD5 Hash"
+        "title": "DevKit: MD5 Hash"
       },
       {
         "command": "devtools.jsonFormat",
-        "title": "DevTools: JSON Format"
+        "title": "DevKit: JSON Format"
       },
       {
         "command": "devtools.jsonMinify",
-        "title": "DevTools: JSON Minify"
+        "title": "DevKit: JSON Minify"
       },
       {
         "command": "devtools.jsonEscape",
-        "title": "DevTools: JSON Escape"
+        "title": "DevKit: JSON Escape"
       },
       {
         "command": "devtools.jsonUnescape",
-        "title": "DevTools: JSON Unescape"
+        "title": "DevKit: JSON Unescape"
       },
       {
         "command": "devtools.timestampToDate",
-        "title": "DevTools: Timestamp to Date"
+        "title": "DevKit: Timestamp to Date"
       },
       {
         "command": "devtools.dateToTimestamp",
-        "title": "DevTools: Date to Timestamp"
+        "title": "DevKit: Date to Timestamp"
       },
       {
         "command": "devtools.runCurl",
-        "title": "DevTools: Run Curl"
+        "title": "DevKit: Run Curl"
+      },
+      {
+        "command": "devtools.jsonViewer",
+        "title": "DevKit: JSON Viewer"
+      },
+      {
+        "command": "devtools.jsonViewerCopyValue",
+        "title": "DevKit: Copy JSON Value"
+      },
+      {
+        "command": "devtools.jsonViewerClear",
+        "title": "DevKit: Clear JSON Viewer"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "devtoolsJsonViewer",
+          "name": "JSON Viewer"
+        }
+      ]
+    },
+    "viewsWelcome": [
+      {
+        "view": "devtoolsJsonViewer",
+        "contents": "Select JSON text and run [DevKit: JSON Viewer](command:devtools.jsonViewer) to visualize it here."
       }
     ],
     "submenus": [
       {
         "id": "devtools.submenu",
-        "label": "DevTools"
+        "label": "DevKit"
       }
     ],
     "menus": {
@@ -152,6 +178,10 @@
         {
           "command": "devtools.dateToTimestamp",
           "group": "5_timestamp"
+        },
+        {
+          "command": "devtools.jsonViewer",
+          "group": "4_json"
         }
       ]
     },
@@ -221,6 +251,12 @@
         "key": "ctrl+alt+shift+t",
         "mac": "ctrl+alt+cmd+t",
         "when": "editorHasSelection"
+      },
+      {
+        "command": "devtools.jsonViewer",
+        "key": "ctrl+alt+v",
+        "mac": "alt+cmd+v",
+        "when": "editorTextFocus"
       }
     ]
   },

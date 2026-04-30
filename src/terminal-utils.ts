@@ -8,7 +8,7 @@ import * as vscode from 'vscode';
 export function executeInTerminal(command: string): void {
   let terminal = vscode.window.activeTerminal;
   if (!terminal) {
-    terminal = vscode.window.createTerminal('DevTools');
+    terminal = vscode.window.createTerminal('DevKit');
   }
   terminal.show();
   terminal.sendText(command);

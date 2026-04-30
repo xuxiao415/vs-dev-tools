@@ -36,7 +36,7 @@ export class CurlCodeLensProvider implements vscode.CodeLensProvider {
       if (!command) {
         const editor = vscode.window.activeTextEditor;
         if (!editor || editor.selection.isEmpty) {
-          vscode.window.showErrorMessage('DevTools: 请选中 curl 命令或通过 CodeLens 按钮运行');
+          vscode.window.showErrorMessage('DevKit: 请选中 curl 命令或通过 CodeLens 按钮运行');
           return;
         }
         command = editor.document.getText(editor.selection);

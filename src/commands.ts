@@ -40,7 +40,7 @@ export function createTextCommand(
       await replaceSelectedText(editor, selection, result);
     } catch (error) {
       if (error instanceof Error) {
-        vscode.window.showErrorMessage(`DevTools: ${error.message}`);
+        vscode.window.showErrorMessage(`DevKit: ${error.message}`);
       }
     }
   };
