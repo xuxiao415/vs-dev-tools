@@ -74,10 +74,22 @@ All shortcuts require a text selection (except JSON Viewer). Forward operations 
 
 ### JSON Viewer (Tree View)
 
-The JSON Viewer displays JSON data as an interactive tree in the Explorer sidebar:
+The JSON Viewer displays JSON data as an interactive tree in the Explorer sidebar. It gives you a structured overview of complex JSON without scrolling through raw text.
+
+![JSON Viewer](images/json_viewer.png)
+
+**What it shows:**
+
+- **Object nodes**: displayed as `key: Object{n}` where `n` is the number of properties, with a collapsible arrow to expand
+- **Array nodes**: displayed as `key: Array[n]` where `n` is the number of elements
+- **String values**: displayed with quotes, e.g. `"model": "tts"`
+- **Number / Boolean / Null values**: displayed inline with type-specific icons
+- **Nested structures**: fully expandable — drill into deeply nested objects and arrays
+
+**How to use:**
 
 - **Auto-detect**: Select JSON text or open a `.json` file, and the tree updates automatically
-- **Manual trigger**: Use `⌥⌘V` (Mac) or `Ctrl+Alt+V` to open the viewer
+- **Manual trigger**: Use `⌥⌘V` (Mac) or `Ctrl+Alt+V` to open and focus the viewer
 - **Array nodes** show element count: `Array[4]`
 - **Object nodes** show property count: `Object{6}`
 - **Click** a primitive value to copy it to clipboard
